@@ -280,7 +280,7 @@ compiler wrapper tool.
 **build\toolchain\win\tool_wrapper.py:** This file is copied to the build directory as part of toolchain setup and is used to set up calls to tools used by the build that need wrappers.
 
 **build\vs_toolchain.py:** This file is used to set up the OS environment to use the depot_tools (Tools for working with Chromium development. [Read more](https://chromium.googlesource.
-com/chromium/tools/depot_tools)) VS toolchain with gyp, and returns the location of the VC runtime DLLs
+com/chromium/tools/depot_tools) ) VS toolchain with gyp, and returns the location of the VC runtime DLLs
 
 **build\win\BUILD.gn:** This file holds the output and scripts files needed for creating the toolchain configuration need for the window environment.
 
