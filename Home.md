@@ -271,17 +271,21 @@ win32 and uwp needs. This file also used to hold the configuration for platform 
 
 **build\config\win\BUILD.gn:** This purpose of this file is to separate out the logic that is used by Windows-only.
 
-**build\toolchain\win\BUILD.gn:** This fileis used to setup the visual studio state. This file helps in development environment for win x86 and Win x64 and its arguments holds the
-compiler wrapper tool.
+**build\toolchain\win\BUILD.gn:** This file is used to setup the visual studio state. This file helps in development environment for win x86 and Win x64 and its arguments holds the compiler wrapper tool.
 
 **build\toolchain\setup_toolchain.py:** This file copies the given "win tool" (which the toolchain uses to wrap compilerinvocations) and the environment blocks for the 32-bit and 
 64-bit builds on Windows to the build directory.
 
 **build\toolchain\win\tool_wrapper.py:** This file is copied to the build directory as part of toolchain setup and is used to set up calls to tools used by the build that need wrappers.
 
+<<<<<<< HEAD
 **build\vs_toolchain.py:** This file is used to set up the OS environment to use the depot_tools (Tools for working with Chromium development. [Read more](https://chromium.googlesource.
 com/chromium/tools/depot_tools) ) VS toolchain with gyp, and returns the location of the VC runtime DLLs
 F
+=======
+**build\vs_toolchain.py:** This file is used to set up the OS environment to use the depot_tools (Tools for working with Chromium development. [Read more](https://chromium.googlesource.com/chromium/tools/depot_tools) ) VS toolchain with gyp, and returns the location of the VC runtime DLLs
+
+>>>>>>> efe73e7aa2f7503618f68b82c4ba6b3a39b93213
 **build\win\BUILD.gn:** This file holds the output and scripts files needed for creating the toolchain configuration need for the window environment.
 
 These files are used to declare all the targets, flags, defines, dependencies, and libraries needed to run the winuwp, win32 successfully. The files also allow build system 
