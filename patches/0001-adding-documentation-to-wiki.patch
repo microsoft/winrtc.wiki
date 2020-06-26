@@ -1,7 +1,7 @@
 From 2fa0a77270e3606721a6886346e0d6ac93869b6a Mon Sep 17 00:00:00 2001
 From: Osahumen Aghasomwan <osaghaso@microsoft.com>
 Date: Fri, 26 Jun 2020 15:58:50 -0700
-Subject: [PATCH] adding documentation to wiki
+Subject: [PATCH 1/2] adding documentation to wiki
 
 ---
  Home.md | 9 ++++++---
