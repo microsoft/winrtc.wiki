@@ -66,7 +66,7 @@ If (is_win) {
   }
 }
 ```
-Adding this to desire BUILD.gn you wish to make adjustment to. This example is making the change to [webrtc/src/BUILD.gn](...). When adding your dependencies make sure its 
+Adding this to desire BUILD.gn you wish to make adjustment to. This example is making the change to [webrtc/src/BUILD.gn](). When adding your dependencies make sure its 
 in an alphabetical order.
 
 ```
@@ -144,7 +144,7 @@ if(is_win){
 }
 
 ```
-There are different variables used for file name handling([see list](https://gn.googlesource.com/gn/+/master/docs/reference.md#func_config)).
+There are different variables used for file name handling([see list](https://gn.googlesource.com/gn/+/master/docs/reference.md)).
 
 ## Options:
 Adding option to the build system
@@ -154,7 +154,7 @@ Adding option to the build system
 --type= executable \\ Restrict outputs to targets matching the given type.
 --as= (buildfile|output|output) \\ used for printing target
 ```
-There are different options variables([see list](https://gn.googlesource.com/gn/+/master/docs/reference.md#func_config)).
+There are different options variables([see list](https://gn.googlesource.com/gn/+/master/docs/reference.md)).
 
 A target is a node in the build graph. It usually represents executable or library file that will be generated. Targets depend on other targets.
 
