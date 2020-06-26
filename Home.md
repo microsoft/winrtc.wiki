@@ -28,7 +28,7 @@ declare build flags. If you need a flag for a single component, you can just dec
 # CREATING AND REMOVING DEPENDENCIES TO THE BUILD SYSTEM
 When creating a dependency for the build, create you C++ source file that your executable is going to depend on. 
 ## Creating a Dependency:
-Add a directory in the WinRTC directory. In the new created directory create a Build.gn file, example.cc and example.h.
+Add a directory in the WinRTC directory. In the new created directory create a BUILD.gn file, example.cc and example.h.
 
 To the example.cc add your desire code
 ```
@@ -49,7 +49,7 @@ namespace webrtc{
 
 #endif
 ```
-Creating the **Build.gn** file.
+Creating the **BUILD.gn** file.
 ```
 Import(“../webRTC/src/webrtc.gni”)
 
@@ -226,8 +226,11 @@ Using this following command. adding the directory example created above to upst
 # Adding the directory to the repo
 $git add examples
 
-# commint the changes
+# commit the changes
 $git commit -m "comment"
+
+# pushing the change
+$
 
 # creating the patch file
 $git format-patch -1 -0 <patches>
